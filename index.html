@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>رسالة خاصة من إبراهيم ❤️</title>
+
+    <style>
+        body {
+            background: linear-gradient(135deg,#141e30,#243b55);
+            font-family: Arial;
+            text-align: center;
+            padding: 50px;
+            color: white;
+        }
+
+        .box {
+            background: rgba(255,255,255,0.1);
+            padding: 30px;
+            border-radius: 20px;
+            max-width: 450px;
+            margin: auto;
+        }
+
+        input {
+            padding: 10px;
+            width: 80%;
+            margin: 10px;
+            border-radius: 10px;
+            border: none;
+            text-align: center;
+        }
+
+        button {
+            padding: 10px 20px;
+            border-radius: 10px;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        #message {
+            margin-top: 20px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+    <h2>🔥 اكتب اسمك وشوف رسالة إبراهيم 🔥</h2>
+    <input type="text" id="name" placeholder="اكتب اسمك هنا">
+    <br>
+    <button onclick="showMessage()">شوف رسالتك ❤️</button>
+    <div id="message"></div>
+</div>
+
+<script>
+function showMessage() {
+
+    let name = document.getElementById("name").value.trim();
+    let messageDiv = document.getElementById("message");
+
+    if (name === "محمود") {
+        messageDiv.innerText = "❤️ محمود: عشرة عمري واخوي اللي مليش غيره";
+    }
+    else if (name === "احمد" || name === "أحمد") {
+        messageDiv.innerText = "🔥 احمد: اخويا ابو حسن الجدعع";
+    }
+    else if (name === "مروان") {
+        messageDiv.innerText = "👑 مروان: اخويا الكبير ان شاء الله تشرفنا يا هندسه";
+    }
+    else if (name === "يوسف") {
+        messageDiv.innerText = "💙 يوسف: اخويا جووو اللي بحبه ودايما مجتهد يا حبيبي";
+    }
+    else if (name === "نور") {
+        messageDiv.innerText = "💖 نور: كل حياتي وعمري كله عشرة خمس سنين وحبه دايما مع بعض ان شاء الله";
+    }
+    else {
+        messageDiv.innerText = "😅 الاسم مش موجود في قايمة المقربين!";
+    }
+}
+</script>
+
+</body>
+</html>
